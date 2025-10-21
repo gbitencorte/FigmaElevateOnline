@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 369px;
+    padding-right: 370px;
+}
+
+.nav-itens{
+    display: flex;
+    font-family: "Montserrat";
+    gap: 29px;
+    margin-top: 50px;
+    list-style: none;
+}
+
+.nav-itens a{
+    color: #fff;
+    font-weight: 600;
+    font-size: 36px;
+    text-decoration: none;
+}
+
+.nav-itens a:hover{
+    color: black;
+}
+
+body{
+    background-color: #565656;
+}
+
+.container{
+    display: flex;
+}
+
+.div-esquerda{
+    width: 50%;
+    margin-top: 171px;
+    padding-left: 50px;
+}
+
+.div-esquerda .div-info{
+    width: 650px;
+    margin: 0 auto;
+    margin-bottom: 56px;
+}
+
+.div-esquerda h1{
+    font-family: "Montserrat";
+    font-weight: 600;
+    font-size: 60px;
+    color: #fff;
+}
+
+.div-esquerda p{
+    font-family: "Montserrat";
+    font-size: 28px;
+    font-weight: 400;
+    color: #fff;
+    margin-top: 55px;
+    text-align: justify;
+}
+
+.div-esquerda .btns-info button{
+    font-size: 24px;
+    width: 203.3333282470703px;
+    height: 57.71636199951172px;
+    border-radius: 79px;
+    margin-top: 50px;
+   
+}
+
+.btns-info .btn-get{
+    background-color: #933FFF;
+    color: #fff;
+    border: none;
+}
+
+.btns-info .btn-learn{
+    background-color: #565656;
+    color: #fff;
+    border-color: #933FFF;
+    margin-left: 56.67px;
+}
+
+.div-direta{
+    padding-top: 171px;
+}
+
+
+
